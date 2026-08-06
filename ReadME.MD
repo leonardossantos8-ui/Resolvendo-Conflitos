@@ -597,7 +597,7 @@ Exemplo:
 ```
 main
 
-joao-silva
+joão-silva
 
 maria-souza
 
@@ -609,7 +609,7 @@ pedro-lima
 # Etapa 9 — Verificar a Estrutura Inicial
 
 Todos os integrantes deverão abrir o arquivo `index.js` e confirmar que ele foi clonado corretamente.
-
+cl
 ---
 
 # 🛠️ Parte 3 — Desenvolvimento Individual
